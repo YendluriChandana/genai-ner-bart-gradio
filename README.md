@@ -125,12 +125,20 @@ demo.launch(share=True, server_port=int(os.environ['PORT4']))
 
 
 ### OUTPUT:
+Getting started with Gradio
 
-<img width="836" height="487" alt="Screenshot 2026-12-01 153019" src="https://github.com/user-attachments/assets/7adfea42-e35f-49c4-9c67-fcfcff7729b6" />
 
-<img width="846" height="527" alt="Screenshot 2026-12-01 153156" src="https://github.com/user-attachments/assets/ad555139-30c0-4ba9-82e1-da7550f84c32" />
+<img width="686" height="272" alt="Screenshot 2026-12-07 154555" src="https://github.com/user-attachments/assets/563cf037-aeb8-476e-ac12-be40a5df4cdd" />
 
-<img width="792" height="525" alt="Screenshot 2026-12-01 153456" src="https://github.com/user-attachments/assets/5f8b9398-277a-4cb2-a51a-4541fe84a52d" />
+Building a Named Entity Recognition app
+
+
+<img width="456" height="410" alt="Screenshot 2026-12-07 154921" src="https://github.com/user-attachments/assets/41454955-eb8f-4501-b1c8-8a9cf3f27dc3" />
+
+Adding a helper function to merge tokens
+
+
+<img width="413" height="358" alt="Screenshot 2026-12-07 155012" src="https://github.com/user-attachments/assets/c6c7a051-be6a-435c-97c0-04347e22ef5c" />
 
 
 ### RESULT:
